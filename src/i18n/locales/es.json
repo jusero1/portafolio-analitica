@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Portafolio · Analítica de Riesgo y Retención"
+  },
+  "nav": {
+    "focus": "Enfoque",
+    "projects": "Proyectos",
+    "about": "Perfil",
+    "code": "GitHub"
+  },
+  "hero": {
+    "kicker": "Economista · Ciencia de datos aplicada al sector financiero",
+    "title": "Modelos y tableros que responden dos preguntas del negocio financiero",
+    "questionA": "¿A quién le presto y en qué condiciones?",
+    "questionB": "¿A quién estoy a punto de perder?",
+    "subtitle": "Portafolio de analítica de riesgo de crédito y retención: del modelo a la decisión de política y su monitoreo.",
+    "ctaProjects": "Ver proyectos",
+    "ctaGithub": "GitHub"
+  },
+  "focus": {
+    "title": "Un solo flujo, no temas sueltos",
+    "subtitle": "Cada proyecto se ubica explícitamente en una capa del ciclo de vida del modelo.",
+    "steps": [
+      { "name": "Datos", "desc": "Fuentes reales, gobierno del dato y SQL de cartera." },
+      { "name": "Modelo", "desc": "Scorecards, uplift y riesgo, con validación y métricas." },
+      { "name": "Decisión", "desc": "Puntos de corte, aprobación y priorización de cobranza." },
+      { "name": "Monitoreo", "desc": "PSI/CSI y salud del modelo en el tiempo." }
+    ]
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Cada tarjeta enlaza al repositorio y, cuando existe, a su demo.",
+    "status": {
+      "live": "Disponible",
+      "planned": "En construcción",
+      "library": "Librería"
+    },
+    "links": {
+      "code": "Código",
+      "demo": "Demo"
+    }
+  },
+  "about": {
+    "title": "Perfil",
+    "body": "Economista con más de cuatro años en ciencia de datos y machine learning aplicados al sector financiero (fintech y banca), trabajando entre equipos de BI y de ciencia de datos. La ventaja del perfil mixto es entender el ciclo completo: modelar, traducir a política y monitorear en producción.",
+    "note": "Datos siempre reales y de fuente pública. Las limitaciones se declaran, no se disimulan."
+  },
+  "footer": {
+    "built": "Construido con React, Vite y Tailwind.",
+    "rights": "Portafolio profesional."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Página no encontrada",
+    "back": "Volver al inicio"
+  }
+}

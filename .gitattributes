@@ -1,0 +1,5 @@
+# Normalise line endings to LF so CI (Linux) and Windows checkouts agree.
+* text=auto eol=lf
+
+*.svg text eol=lf
+*.png binary

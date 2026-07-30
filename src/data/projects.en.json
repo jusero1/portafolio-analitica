@@ -1,0 +1,86 @@
+[
+  {
+    "id": "credit-scoring",
+    "name": "credit-scoring",
+    "tagline": "Interpretable scorecard (WOE + IV) benchmarked against LightGBM on real credit-card data, with a scoring API. Interpretability costs ~0.03 of Gini.",
+    "axis": "Credit risk",
+    "layer": "Model",
+    "status": "live",
+    "featured": true,
+    "tech": ["Python", "scikit-learn", "LightGBM", "WOE/IV", "FastAPI"],
+    "repoUrl": "https://github.com/jusero1/credit-scoring",
+    "demoUrl": "https://nbviewer.org/github/jusero1/credit-scoring/blob/main/notebooks/04_business_evaluation.ipynb"
+  },
+  {
+    "id": "riskkit",
+    "name": "riskkit",
+    "tagline": "The portfolio's shared library: metrics (KS, Gini, PSI, CSI) and WOE/IV binning with tests. Installed by tag in every satellite.",
+    "axis": "Cross-cutting",
+    "layer": "Base",
+    "status": "library",
+    "featured": false,
+    "tech": ["Python", "pytest", "WOE/IV", "numpy"],
+    "repoUrl": "https://github.com/jusero1/riskkit",
+    "demoUrl": null
+  },
+  {
+    "id": "churn-prediction-uplift",
+    "name": "churn-prediction-uplift",
+    "tagline": "Churn prediction and uplift: who is worth contacting, not just who will leave. Survival analysis (Kaplan-Meier, Cox) and a campaign simulation.",
+    "axis": "Retention",
+    "layer": "Model",
+    "status": "planned",
+    "featured": false,
+    "tech": ["Python", "uplift", "survival"],
+    "repoUrl": "https://github.com/jusero1/churn-prediction-uplift",
+    "demoUrl": null
+  },
+  {
+    "id": "collections-analytics",
+    "name": "collections-analytics",
+    "tagline": "Collections analytics: roll rates, cure rates and case prioritisation by score × bucket × balance.",
+    "axis": "Credit risk",
+    "layer": "Policy decision",
+    "status": "planned",
+    "featured": false,
+    "tech": ["Python", "SQL", "roll rates"],
+    "repoUrl": "https://github.com/jusero1/collections-analytics",
+    "demoUrl": null
+  },
+  {
+    "id": "health-network-analytics",
+    "name": "health-network-analytics",
+    "tagline": "The risk framework, transferred to health: network sufficiency, geo-referenced access and readmission risk with an equity analysis.",
+    "axis": "Health (regulated sector)",
+    "layer": "Model + Decision",
+    "status": "planned",
+    "featured": false,
+    "tech": ["Python", "GeoPandas", "equity"],
+    "repoUrl": "https://github.com/jusero1/health-network-analytics",
+    "demoUrl": null
+  },
+  {
+    "id": "sql-riesgo-cobranza",
+    "name": "sql-riesgo-cobranza",
+    "tagline": "A SQL library for risk and portfolio: DPD, buckets, roll rates with window functions, vintages with CTEs and PAR30/90.",
+    "axis": "Credit risk",
+    "layer": "Data",
+    "status": "planned",
+    "featured": false,
+    "tech": ["SQL", "window functions", "CTEs"],
+    "repoUrl": "https://github.com/jusero1/sql-riesgo-cobranza",
+    "demoUrl": null
+  },
+  {
+    "id": "model-monitoring-psi",
+    "name": "model-monitoring-psi",
+    "tagline": "Production model monitoring: PSI/CSI per variable and period, and a model-health traffic light.",
+    "axis": "Risk & retention",
+    "layer": "Monitoring",
+    "status": "planned",
+    "featured": false,
+    "tech": ["Python", "Streamlit", "PSI/CSI"],
+    "repoUrl": "https://github.com/jusero1/model-monitoring-psi",
+    "demoUrl": null
+  }
+]

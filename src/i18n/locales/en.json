@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Portfolio · Risk & Retention Analytics"
+  },
+  "nav": {
+    "focus": "Focus",
+    "projects": "Projects",
+    "about": "Profile",
+    "code": "GitHub"
+  },
+  "hero": {
+    "kicker": "Economist · Data science applied to financial services",
+    "title": "Models and dashboards that answer two questions of the lending business",
+    "questionA": "Who do I lend to, and on what terms?",
+    "questionB": "Who am I about to lose?",
+    "subtitle": "A risk-and-retention analytics portfolio: from the model to the policy decision and its monitoring.",
+    "ctaProjects": "View projects",
+    "ctaGithub": "GitHub"
+  },
+  "focus": {
+    "title": "One flow, not scattered topics",
+    "subtitle": "Every project sits explicitly in one layer of the model lifecycle.",
+    "steps": [
+      { "name": "Data", "desc": "Real sources, data governance and portfolio SQL." },
+      { "name": "Model", "desc": "Scorecards, uplift and risk, with validation and metrics." },
+      { "name": "Decision", "desc": "Cutoffs, approval policy and collections priority." },
+      { "name": "Monitoring", "desc": "PSI/CSI and model health over time." }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Each card links to the repository and, where it exists, to its demo.",
+    "status": {
+      "live": "Available",
+      "planned": "In progress",
+      "library": "Library"
+    },
+    "links": {
+      "code": "Code",
+      "demo": "Demo"
+    }
+  },
+  "about": {
+    "title": "Profile",
+    "body": "Economist with 4+ years in data science and machine learning applied to financial services (fintech and banking), working across BI and data science teams. The strength of the mixed profile is understanding the full cycle: model, translate into policy, and monitor in production.",
+    "note": "Always real, public-source data. Limitations are stated, not hidden."
+  },
+  "footer": {
+    "built": "Built with React, Vite and Tailwind.",
+    "rights": "Professional portfolio."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "back": "Back to home"
+  }
+}
