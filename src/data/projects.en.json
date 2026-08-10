@@ -29,7 +29,7 @@
     "tagline": "Churn prediction and uplift: who is worth contacting, not just who will leave. Survival analysis (Kaplan-Meier, Cox) and a campaign simulation.",
     "axis": "Retention",
     "layer": "Model",
-    "status": "planned",
+    "status": "live",
     "featured": false,
     "tech": ["Python", "uplift", "survival"],
     "repoUrl": "https://github.com/jusero1/churn-prediction-uplift",

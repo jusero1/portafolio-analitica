@@ -29,7 +29,7 @@
     "tagline": "Predicción de fuga y uplift: a quién sirve contactar, no solo quién se va. Supervivencia (Kaplan-Meier, Cox) y simulación de campaña.",
     "axis": "Retención",
     "layer": "Modelo",
-    "status": "planned",
+    "status": "live",
     "featured": false,
     "tech": ["Python", "uplift", "survival"],
     "repoUrl": "https://github.com/jusero1/churn-prediction-uplift",
