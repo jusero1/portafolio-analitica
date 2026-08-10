@@ -65,7 +65,7 @@
     "tagline": "A SQL library for risk and portfolio: DPD, buckets, roll rates with window functions, vintages with CTEs and PAR30/90.",
     "axis": "Credit risk",
     "layer": "Data",
-    "status": "planned",
+    "status": "live",
     "featured": false,
     "tech": ["SQL", "window functions", "CTEs"],
     "repoUrl": "https://github.com/jusero1/sql-riesgo-cobranza",
