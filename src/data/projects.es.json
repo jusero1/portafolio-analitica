@@ -53,7 +53,7 @@
     "tagline": "El marco de riesgo, transferido a salud: suficiencia de red, acceso georreferenciado y riesgo de reingreso con análisis de equidad.",
     "axis": "Salud (sector regulado)",
     "layer": "Modelo + Decisión",
-    "status": "planned",
+    "status": "live",
     "featured": false,
     "tech": ["Python", "GeoPandas", "equity"],
     "repoUrl": "https://github.com/jusero1/health-network-analytics",
