@@ -38,10 +38,10 @@
   {
     "id": "collections-analytics",
     "name": "collections-analytics",
-    "tagline": "Collections analytics: roll rates, cure rates and case prioritisation by score × bucket × balance.",
+    "tagline": "Collections prioritisation by expected loss (PD × EAD × LGD), with LGD measured from real recoveries and score × balance rules.",
     "axis": "Credit risk",
     "layer": "Policy decision",
-    "status": "planned",
+    "status": "live",
     "featured": false,
     "tech": ["Python", "SQL", "roll rates"],
     "repoUrl": "https://github.com/jusero1/collections-analytics",

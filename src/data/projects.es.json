@@ -38,10 +38,10 @@
   {
     "id": "collections-analytics",
     "name": "collections-analytics",
-    "tagline": "Analítica de cobranza: roll rates, cure rates y priorización de gestión por score × bucket × saldo.",
+    "tagline": "Priorización de cobranza por pérdida esperada (PD × EAD × LGD), con LGD medido de recuperaciones reales y reglas score × saldo.",
     "axis": "Riesgo de crédito",
     "layer": "Decisión de política",
-    "status": "planned",
+    "status": "live",
     "featured": false,
     "tech": ["Python", "SQL", "roll rates"],
     "repoUrl": "https://github.com/jusero1/collections-analytics",
